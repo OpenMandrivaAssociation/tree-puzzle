@@ -1,6 +1,6 @@
 Name:		tree-puzzle
 Version:	5.2
-Release:	6
+Release:	7
 Summary:	Maximum likelihood analysis for nucleotide, amino acid and two-state data
 Group:		Sciences/Biology
 License:	GPL
